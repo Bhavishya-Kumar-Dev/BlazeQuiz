@@ -6,7 +6,6 @@ from datetime import datetime
 from manager import questions
 # Quiz data
 quiz_data =questions()
-
 class MDQuizApp(ctk.CTk):
     def __init__(self):
         super().__init__()

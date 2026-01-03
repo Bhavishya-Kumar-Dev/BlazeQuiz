@@ -1,7 +1,7 @@
 import csv
 from random import randint
 def questions():
-    with open("validation.csv","r",encoding="utf-8") as file:
+    with open("BlazeQuiz/validation.csv","r",encoding="utf-8") as file:
         reader=csv.reader(file)
         lst=list(reader)
         dataset_len=len(lst)
@@ -20,7 +20,9 @@ def questions():
             question_set[i][4],
             question_set[i][5],
         ],
-        "correct": question_set[i][6]
+        "correct": int(question_set[i][6])
         }
         question_lst.append(temp_dic)
     return question_lst
+# print(questions())
+# print("Status::Ok")
